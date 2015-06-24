@@ -12,4 +12,4 @@ The purpose behind Theme Components are to increase readability within your view
 {{ component_componentname('Data may be passed through as well.') }}
 ```
 
-To find our more about this process, head on over to the [Register & Use Components](https://github.com/caffeinated/themes/wiki/Register-And-Using-Components) page.
+To find our more about this process, head on over to the [Registering & Use Components](Registering-And-Using-Components) page.
