@@ -8,7 +8,7 @@ You may define your default active theme through the provided config file. This 
 ```php
 ...
 
-	'active' => 'foobar'
+    'active' => 'foobar'
 
 ...
 ```
@@ -19,11 +19,13 @@ If you're building a larger application that may provide the means to dynamicall
 
 **app/Http/Controllers/Controller.php**
 ```php
+use Theme;
+
 ...
 
 public function __construct()
 {
-	\Theme::setActive('foobar');
+    Theme::setActive('foobar');
 }
 
 ...
