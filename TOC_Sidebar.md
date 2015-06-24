@@ -6,11 +6,12 @@
 5. [Manifest File](Manifest-File)
 6. [Setting The Active Theme](Setting-The-Active-Theme)
 7. [Views & Responses](Views-And-Responses)
-8. [Facade Reference](Facade-Reference)
+8. [Components Overview](Components-Overview)
+9. [Registering & Using Components](Registering-And-Using-Components)
+10. [Facade Reference](Facade-Reference)
 
 ##### Components
-1. [Overview](Components-Overview)
-2. [Register & Using Components](Register-And-Using-Components)
+
 
 ---
 
