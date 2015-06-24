@@ -10,9 +10,6 @@
 9. [Registering & Using Components](Registering-And-Using-Components)
 10. [Facade Reference](Facade-Reference)
 
-##### Components
-
-
 ---
 
 ##### Facade Reference
