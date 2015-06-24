@@ -4,7 +4,7 @@ Using The Config File
 ---------------------
 You may define your default active theme through the provided config file. This is the easiest way if you don't plan on supporting many themes within your application.
 
-**config/caffeinated/themes.php**
+**config/themes.php**
 ```php
 ...
 
