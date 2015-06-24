@@ -1,4 +1,4 @@
-Each theme can come supplied with a manifest file (`theme.json`) stored at the root of the theme, which can detail any supplemental details about the theme. Below is an example of what a theme manifest file could contain:
+Each theme must come supplied with a manifest file (`theme.json`) stored at the root of the theme, which defines supplemental details about the theme. Below is an example of what a theme manifest file could contain:
 
 ```json
 {
