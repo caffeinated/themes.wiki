@@ -3,9 +3,9 @@ The Caffeinated Themes package comes with a handy Facade to make calling and loa
 **Themes**
 - [`Theme::all()`](#themeall)
 - [`Theme::getActive()`](#themegetactive)
-- [`Theme::setActive($theme)`](#themesetactive$theme)
-- [`Theme::view($view, $data)`](#themeview$view,-$data)
-- [`Theme::response($view, $data, $status, $headers)`](#themeresponse$view,-$data,-$status,-$headers)
+- [`Theme::setActive($theme)`](#themesetactivetheme)
+- [`Theme::view($view, $data)`](#themeviewviewdata)
+- [`Theme::response($view, $data, $status, $headers)`](#themeresponseviewdatastatusheaders)
 
 **Components**
 - [`Component::register($name, $callback)`](#componentregister$name,-$callback)
