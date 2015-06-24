@@ -2,13 +2,11 @@
 1. [Home](Home)
 2. [Installation](Installation)
 3. [Configuration](Configuration)
-
-##### Themes
-- [Folder Structure](Folder-Structure)
-- [Manifest File](Manifest-File)
-- [Setting The Active Theme](Setting-The-Active-Theme)
-- [Views & Responses](Views-And-Responses)
+4. [Folder Structure](Folder-Structure)
+5. [Manifest File](Manifest-File)
+6. [Setting The Active Theme](Setting-The-Active-Theme)
+7. [Views & Responses](Views-And-Responses)
 
 ##### Components
-- [Overview](Components-Overview)
-- [Register & Using Components](Register-And-Using-Components)
+1. [Overview](Components-Overview)
+2. [Register & Using Components](Register-And-Using-Components)
