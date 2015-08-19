@@ -1,4 +1,4 @@
-Setting the active theme is incredibly easy. There are two methods that you can use, both of which will be covered below.
+Setting the active theme is incredibly easy. There are two methods that you can use, which will be covered below.
 
 Using The Config File
 ---------------------
