@@ -32,6 +32,7 @@ Caffeinated\Themes\ThemesServiceProvider::class,
 ##### Facade
 ```php
 'Theme' => Caffeinated\Themes\Facades\Theme::class,
+'Component' => Caffeinated\Themes\Facades\Component::class,
 ```
 
 And that's it! With your coffee in reach, start building some awesome themes!
