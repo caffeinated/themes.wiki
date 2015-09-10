@@ -21,6 +21,7 @@ Once this operation is complete, simply add both the service provider and facade
 ##### Facade
 ```php
 'Theme' => 'Caffeinated\Themes\Facades\Theme',
+'Component' => 'Caffeinated\Themes\Facades\Component',
 ```
 
 #### Laravel 5.1.x
