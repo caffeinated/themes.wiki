@@ -98,3 +98,19 @@ Now, for our login.blade.php:
 ```
 
 Note that we are using `@extends('bootstrap::layout')` in our login view, where `bootstrap` is a theme slug defined in our theme.json and `layout` is our layout file.
+
+## Child Theme
+
+Within your theme's manifest file, simply set a ```parent``` key to the slug of the parent theme you'd like to inherit.
+
+```
+{
+    "name": "Darkly",
+    "description": "Darkly bootstrap theme.",
+    "author": "Kai",
+    "version": "1.0.0",
+    "parent": "bootstrap"
+}
+```
+
+Caffeinated Themes will then load any missing view files from the parent theme.
