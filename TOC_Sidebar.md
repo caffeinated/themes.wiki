@@ -10,7 +10,7 @@
 9. [Registering & Using Components](Registering-And-Using-Components)
 10. [Facade Reference](Facade-Reference)
 11. [Sample Usage](sample-Usage)
-
+12. [Usage in Spark](Usage-in-Spark)
 ---
 
 ##### Facade Reference
