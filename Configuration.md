@@ -7,8 +7,11 @@ To publish the bundled config file, simply run Laravel's `vendor:publish` Artisa
 ```
 php artisan vendor:publish
 ```
+This will copy the bundled config file to `config/themes.php` together with other vendor files. If you just want to publish Caffeinated Themes config file, run Artisan command:
 
-This will copy the bundled config file to `config/themes.php`.
+```
+php artisan vendor:publish --provider="Caffeinated\Themes\ThemesServiceProvider"
+```
 
 Configuration Options
 ---------------------
