@@ -37,6 +37,8 @@ $activeTheme = Theme::getActive();
 ### Theme::setActive($theme)
 Sets the active theme that will be used to retrieve view files from.
 
+(In Laravel 5.4+ use setCurrent)
+
 #### Parameters
 - `$theme` (string) Theme slug. *Required*
 
