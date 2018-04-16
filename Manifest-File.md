@@ -10,16 +10,4 @@ Each theme must come supplied with a manifest file (`theme.json`) stored at the 
 }
 ```
 
-The manifest file can store any "fields" that you'd like. These values can be retrieved and even set through a couple helper methods:
-
-Get Manifest Properties
------------------------
-```php
-echo Theme::getProperty('theme::property_key', 'default value if nothing is returned');
-```
-
-Set Manifest Properties
------------------------
-```php
-Theme::setProperty('theme::property_key', 'new value to be set');
-```
+The manifest file can store any "fields" that you'd like. Behind the scenes Themes and their manifest information are resolved to Collections, so retrieving and setting data on the fly is easy.
