@@ -15,7 +15,7 @@ You may define your default active theme through the provided config file. This 
 
 Setting During Run-Time
 -----------------------
-If you're building a larger application that may provide the means to dynamically change the theme, then you may do so through the use of the `Theme::setActive()` method. The most common place to put this call is from within a base Controller's `__construct()` method.
+If you're building a larger application that may provide the means to dynamically change the theme, then you may do so through the use of the `Theme::set()` method. The most common place to put this call is from within a base Controller's `__construct()` method.
 
 **app/Http/Controllers/Controller.php**
 ```php
@@ -25,7 +25,7 @@ use Theme;
 
 public function __construct()
 {
-    Theme::setActive('foobar');
+    Theme::set('foobar');
 }
 
 ...
